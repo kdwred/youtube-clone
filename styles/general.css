@@ -1,0 +1,30 @@
+p {
+        font-family: Roboto, Arial;
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+
+body {
+    margin: 0;
+    padding-top: 100px;
+    padding-left: 96px;
+    padding-right: 24px;
+}
+
+.video-time {
+  background-color: black;
+  color: white;
+  position: absolute;
+  bottom: 9px;
+  right: 8px;
+  border-radius: 7px;
+  padding-right: 5px;
+  padding-left: 3px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  font-family: Roboto, Arial;
+  font-size: 12px;
+  font-weight: 500;
+
+  
+}
